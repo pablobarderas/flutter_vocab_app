@@ -1,0 +1,5 @@
+import 'platform_storage_stub.dart'
+    if (dart.library.io) 'platform_storage_io.dart'
+    if (dart.library.html) 'platform_storage_web.dart';
+
+class PlatformStorage extends PlatformStorageBase {}
